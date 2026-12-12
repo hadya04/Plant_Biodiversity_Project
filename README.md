@@ -2,7 +2,7 @@
 
 Analyse reproductible de données biologiques sur des plantes (TP1 : Recherche reproductible avec Git, GitHub et Jupyter).
 
-**Auteur :** Nezzari Zakaria — **Enseignante :** Sekhri Roumeissa
+**Auteur :** HENNACHI HADYA — **Enseignante :** Sekhri Roumeissa
 
 ## Objectif
 Étudier la relation entre des variables environnementales (température, précipitations) et des traits des plantes (hauteur, surface foliaire, biomasse).
